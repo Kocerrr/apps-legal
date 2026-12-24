@@ -1,0 +1,2 @@
+# apps-legal
+Apps privacy
